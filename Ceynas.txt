@@ -1,0 +1,1200 @@
+commit f44d04e2261f70af7b66c3eb83e67a9c1622a781
+Author:     CeynasDev <devonceynas435@gmail.com>
+AuthorDate: 2026-10-14 11:29:40 +0000
+Commit:     CeynasDev <devonceynas435@gmail.com>
+CommitDate: 2026-10-14 11:29:40 +0000
+
+    Oct 14
+
+diff --git a/emmet-laboratory/portfolio.html b/emmet-laboratory/portfolio.html
+index e81788f..cb18cac 100644
+--- a/emmet-laboratory/portfolio.html
++++ b/emmet-laboratory/portfolio.html
+@@ -13,7 +13,7 @@
+             <a href="#About">About</a>
+             <a href="#Skills">Skills</a>
+             <a href="#Projects">Projects</a>
+-            <a href="Contact">Contact</a>
++            <a href="#Contact">Contact</a>
+         </h1>
+         <hr>
+     </ul>
+@@ -64,13 +64,18 @@
+     </section>
+     <hr>
+ 
++    <section id="Contact">
++            <h2>Contact</h2>
+ 
++    <form>
++            <input type="text" name="name" id="name" placeholder="Name" required>
++            <input type="email" name="email" id="email" placeholder="Email" required>
++            <input type="text" name="subject" id="subject" placeholder="Subject" required>
++            <textarea name="message" id="message" placeholder="Message" required></textarea>
+ 
+-
+-
+-
+-
+-
++         <input type="submit" value="Submit">
++        </form>
++    </section>
+ 
+     </section>
+ 
+
+commit f623fe3004205f22425bd73e6e47e730e84d4d55
+Author:     CeynasDev <devonceynas435@gmail.com>
+AuthorDate: 2026-10-14 01:55:53 +0000
+Commit:     CeynasDev <devonceynas435@gmail.com>
+CommitDate: 2026-10-14 01:55:53 +0000
+
+    Oct 14
+
+diff --git a/emmet-laboratory/portfolio.html b/emmet-laboratory/portfolio.html
+index 6df553e..e81788f 100644
+--- a/emmet-laboratory/portfolio.html
++++ b/emmet-laboratory/portfolio.html
+@@ -12,7 +12,7 @@
+             <a href="Home">Home</a>
+             <a href="#About">About</a>
+             <a href="#Skills">Skills</a>
+-            <a href="Projects">Projects</a>
++            <a href="#Projects">Projects</a>
+             <a href="Contact">Contact</a>
+         </h1>
+         <hr>
+@@ -39,9 +39,42 @@
+             <li>Git</li>
+         </ul>
+     </section>
++<hr>
++    <section id="Projects">
++        <section align="center">
++            <h2>Projects</h2>
++            <p>Here are some of my projects.</p>
++            <div class="project-container">
++                <div class="project-card">
++                <h3>Youtube</h3>
++                <p>a website that lets you make videos and watch videos.</p>
++                <a href="https://www.youtube.com/">See Link</a>
++        
++            <div class="project-container">
++                <div class="project-card">
++                <h3>Instagram</h3>
++                <p>a website that lets you share photos and make friends.</p>
++                <a href="https://www.instagram.com/">See Link</a>
++        
++            <div class="project-container">
++                <div class="project-card">
++                <h3>Facebook</h3>
++                <p>a website that shares things you like.</p>
++                <a href="https://www.facebook.com/">See Link</a>
++    </section>
++    <hr>
++
++
++
++
+ 
+ 
+ 
++
++
++    </section>
++
++
+     <hr>
+     <footer align="center">
+        <p>&copy 2026 - Devon</p>
+
+commit ddcc24d6ccad1243dda120cdb00f189c6243a168
+Author:     CeynasDev <devonceynas435@gmail.com>
+AuthorDate: 2026-10-12 01:49:41 +0000
+Commit:     CeynasDev <devonceynas435@gmail.com>
+CommitDate: 2026-10-12 01:49:41 +0000
+
+    Oct 12
+
+diff --git a/emmet-laboratory/05-semantic.html b/emmet-laboratory/05-semantic.html
+index ca415cb..50a07c7 100644
+--- a/emmet-laboratory/05-semantic.html
++++ b/emmet-laboratory/05-semantic.html
+@@ -32,7 +32,7 @@
+     </main>
+ 
+     <footer align="center">
+-        <p>&copy all rights reserved</p>
++        <p>&copy 2026 - Ceynas Devon, all rights reserved</p>
+     </footer>
+ 
+ 
+diff --git a/emmet-laboratory/portfolio.html b/emmet-laboratory/portfolio.html
+index b705c23..6df553e 100644
+--- a/emmet-laboratory/portfolio.html
++++ b/emmet-laboratory/portfolio.html
+@@ -10,20 +10,42 @@
+    <ul align="center">
+         <h1>
+             <a href="Home">Home</a>
+-            <a href="About">About</a>
+-            <a href="Skills">Skills</a>
++            <a href="#About">About</a>
++            <a href="#Skills">Skills</a>
+             <a href="Projects">Projects</a>
+             <a href="Contact">Contact</a>
+         </h1>
+         <hr>
+     </ul>
+ 
+-       <h2 align="center">Ceynas, Devon Angelo M.</h2>
+-        <p align="center">I am Devon Ceynas and welcome to my portfolio, here you can see all my skills, project, and contacts.</p>
++       <section id="About">
++           <h2 align="center">Ceynas, Devon Angelo M.</h2>
++            <p align="center">I am Devon Ceynas and welcome to my portfolio, here you can see all my skills, project, and contacts.</p>
++       </section>
+ 
+         <p align="center" ><img src="images/profile.jpg" alt="Profile Photo" width="250" height="250" style="border-radius: 100%;"</a></p>
+         <p align="center">Hi, I’m Devon Angelo M. Ceynas, an Information Technology student at the University of the Cordilleras with a background in the STEM track from Esperanza Integrated School. I’m passionate about modern technology, software development, and web design, always looking for practical ways to build clean, functional digital solutions. When I’m away from my code and screens, I stay active on the volleyball court, work on creative design projects, and enjoy music through chorale singing. I love balancing my technical pursuits with gaming and creative outlets as I work toward expanding my skills in the IT world.</p>
++    <hr>
+     
++    
++    <section id="Skills">
++        <h1>Skills</h1>    
++        <ul>
++            <li>Html</li>
++            <li>CSS</li>
++            <li>JavaScript</li>
++            <li>PHP</li>
++            <li>MySQL</li>
++            <li>Git</li>
++        </ul>
++    </section>
++
++
++
++    <hr>
++    <footer align="center">
++       <p>&copy 2026 - Devon</p>
++    </footer>
+ 
+ 
+ </body>
+
+commit fb71d03c4162be26935b9f512eaa9f2b131e69dd
+Author:     CeynasDev <devonceynas435@gmail.com>
+AuthorDate: 2026-10-09 01:47:13 +0000
+Commit:     CeynasDev <devonceynas435@gmail.com>
+CommitDate: 2026-10-09 01:47:13 +0000
+
+    Oct 10,2026
+
+diff --git a/emmet-laboratory/03-navigation.html b/emmet-laboratory/03-navigation.html
+index 598d391..cdc0257 100644
+--- a/emmet-laboratory/03-navigation.html
++++ b/emmet-laboratory/03-navigation.html
+@@ -66,6 +66,13 @@
+         </ul>
+     </nav>
+ 
++    <input type="text" placeholder="Enter your name">
++    <p></p>
++    <input type="email" placeholder="Enter your email">
++    <p></p>
++    <img src="images/profile.jpg" alt="Profile Photo">
++    <p></p>
++    <a href="https://www.google.com">Google</a>
+ 
+ 
+ 
+diff --git a/emmet-laboratory/04-form.html b/emmet-laboratory/04-form.html
+new file mode 100644
+index 0000000..a3ed6a2
+--- /dev/null
++++ b/emmet-laboratory/04-form.html
+@@ -0,0 +1,57 @@
++<!DOCTYPE html>
++<html lang="en">
++<head>
++    <meta charset="UTF-8">
++    <meta name="viewport" content="width=device-width, initial-scale=1.0">
++    <title>Document</title>
++</head>
++<body>
++  <form action="/submit" method="post">
++      
++      <input type="text" name="" id="">
++      <input type="email" name="" id="">
++      <input type="password" name="" id="">
++      <input type="checkbox" name="" id="">
++      <input type="radio" name="" id="">
++      <input type="submit" value="">
++      <p></p>
++      <label for="student ID">Student ID:</label>
++      <input type="student ID" name="Student ID" id="Student ID" placeholder="Enter Your ID">
++      <p></p>
++      <label for="Name">Full Name:</label>
++      <input type="Name" name="Full Name" id="Full Name" placeholder="Enter your name">
++      <p></p>
++      <label for="Password">Password:</label>
++      <input type="Password" name="Password" id="Password" placeholder="Enter your password">
++      <p></p>
++      <label for="Gender">Gender:</label>
++      <input type="radio" name="Gender" id="male">
++      <label for="male">Male</label>
++      <input type="radio" name="Gender" id="female">
++      <label for="female">Female</label>
++      <p></p>
++      <label for="course">Course:</label>
++      <select name="" id="">
++          <option value="course">selected course</option>
++          <option value="BSIT">BS information technology</option>
++          <option value="BSCS">BS computer science</option>
++      </select>
++      <p></p>
++      <label for="hobbies">Hobbies:</label>
++      <input type="text" name="" id="" placeholder="">
++      <p></p>
++      <label for="address">Address</label>
++      <input type="text" name="" id="" placeholder="Enter your address">
++      <p></p>
++      <label for="submit>submit</label>
++      <input type="submit" value="">
++    
++
++
++
++
++
++  </form>  
++
++</body>
++</html>
+\ No newline at end of file
+diff --git a/emmet-laboratory/05-semantic.html b/emmet-laboratory/05-semantic.html
+new file mode 100644
+index 0000000..ca415cb
+--- /dev/null
++++ b/emmet-laboratory/05-semantic.html
+@@ -0,0 +1,46 @@
++<!DOCTYPE html>
++<html lang="en">
++<head>
++    <meta charset="UTF-8">
++    <meta name="viewport" content="width=device-width, initial-scale=1.0">
++    <title>Document</title>
++</head>
++<body>
++    
++    <header>
++        <h1 align="center">OMNITRIX</h1>
++    </header>
++
++    <nav>
++        <ul align="center">
++            <a href="About">About</a>
++            <a href="Aliens">Aliens</a>
++            <a href="Tier">Tier</a>
++            <a href="Level">Level</a>
++        </ul>
++    </nav>
++
++    <main>
++        <section>
++            <article align="center">
++                <h2>Ben 10</h2>
++                <p>Ben Tennyson’s life changed forever during a childhood camping trip when he unexpectedly discovered the alien device known as the Omnitrix. While transforming into powerful extraterrestrial creatures brings an incredible rush, it also carries the heavy burden of protecting the entire planet from dangerous cosmic threats. Balancing these sudden intergalactic battles with the everyday struggles of being a normal teenager makes keeping up with high school nearly impossible. Unexpected glitches in the device frequently force him to adapt on the fly, testing his instincts during high-stakes fights when things don't go according to plan. Ultimately, Ben learns that being a true hero relies on inner courage and personal responsibility rather than just relying on the watch on his wrist.</p>
++
++
++            </article>
++        </section>
++    </main>
++
++    <footer align="center">
++        <p>&copy all rights reserved</p>
++    </footer>
++
++
++
++
++
++
++
++
++</body>
++</html>
+\ No newline at end of file
+diff --git a/HTML-LAB/images/profile.jpg b/emmet-laboratory/images/profile.jpg
+similarity index 100%
+rename from HTML-LAB/images/profile.jpg
+rename to emmet-laboratory/images/profile.jpg
+diff --git a/emmet-laboratory/portfolio.html b/emmet-laboratory/portfolio.html
+new file mode 100644
+index 0000000..b705c23
+--- /dev/null
++++ b/emmet-laboratory/portfolio.html
+@@ -0,0 +1,30 @@
++<!DOCTYPE html>
++<html lang="en">
++<head>
++    <meta charset="UTF-8">
++    <meta name="viewport" content="width=device-width, initial-scale=1.0">
++    <title>Document</title>
++</head>
++<body>
++    
++   <ul align="center">
++        <h1>
++            <a href="Home">Home</a>
++            <a href="About">About</a>
++            <a href="Skills">Skills</a>
++            <a href="Projects">Projects</a>
++            <a href="Contact">Contact</a>
++        </h1>
++        <hr>
++    </ul>
++
++       <h2 align="center">Ceynas, Devon Angelo M.</h2>
++        <p align="center">I am Devon Ceynas and welcome to my portfolio, here you can see all my skills, project, and contacts.</p>
++
++        <p align="center" ><img src="images/profile.jpg" alt="Profile Photo" width="250" height="250" style="border-radius: 100%;"</a></p>
++        <p align="center">Hi, I’m Devon Angelo M. Ceynas, an Information Technology student at the University of the Cordilleras with a background in the STEM track from Esperanza Integrated School. I’m passionate about modern technology, software development, and web design, always looking for practical ways to build clean, functional digital solutions. When I’m away from my code and screens, I stay active on the volleyball court, work on creative design projects, and enjoy music through chorale singing. I love balancing my technical pursuits with gaming and creative outlets as I work toward expanding my skills in the IT world.</p>
++    
++
++
++</body>
++</html>
+\ No newline at end of file
+
+commit 33a8fcf52e560887b5e3db42c76568361b47367b
+Author:     CeynasDev <devonceynas435@gmail.com>
+AuthorDate: 2026-10-05 01:49:11 +0000
+Commit:     CeynasDev <devonceynas435@gmail.com>
+CommitDate: 2026-10-05 01:49:11 +0000
+
+    Oct 5
+
+diff --git a/HTML-LAB/images.html b/HTML-LAB/images.html
+index e69de29..baa679a 100644
+--- a/HTML-LAB/images.html
++++ b/HTML-LAB/images.html
+@@ -0,0 +1,30 @@
++<!DOCTYPE html>
++<html lang="en">
++<head>
++    <meta charset="UTF-8">
++    <meta name="viewport" content="width=device-width, initial-scale=1.0">
++    <title>IMAGES</title>
++</head>
++<body>
++    
++    <section id="profile">
++        <h2>Profile</h2>
++
++        <a href="https://github.com">
++            <img
++                src="images/profile.jpg"
++                alt="Profile Photo"
++                width="250"
++                height="250"
++        </a>
++        <a href=""></a>
++       
++    </section>
++
++     <h1>Ceynas, Devon Angelo M.</h1>
++        <p>
++            Hi! I am Devon Ceynas I live in Esperanza Sison, Pangasina and I am 19 years old, I like to play volleyball and listen to music.
++        </p>
++
++</body>
++</html>
+\ No newline at end of file
+diff --git a/HTML-LAB/images/profile.jpg b/HTML-LAB/images/profile.jpg
+new file mode 100644
+index 0000000..a56f980
+Binary files /dev/null and b/HTML-LAB/images/profile.jpg differ
+diff --git a/HTML-LAB/multimedia.html b/HTML-LAB/multimedia.html
+new file mode 100644
+index 0000000..c5f318e
+--- /dev/null
++++ b/HTML-LAB/multimedia.html
+@@ -0,0 +1,15 @@
++    <!DOCTYPE html>
++    <html lang="en">
++    <head>
++        <meta charset="UTF-8">
++        <meta name="viewport" content="width=device-width, initial-scale=1.0">
++        <title>Document</title>
++    </head>
++    <body>
++         
++        img
++
++
++
++    </body>
++    </html>
+\ No newline at end of file
+diff --git a/HTML-LAB/registration.html b/HTML-LAB/registration.html
+new file mode 100644
+index 0000000..003acf6
+--- /dev/null
++++ b/HTML-LAB/registration.html
+@@ -0,0 +1,65 @@
++<!DOCTYPE html>
++<html lang="en">
++<head>
++    <meta charset="UTF-8">
++    <meta name="viewport" content="width=device-width, initial-scale=1.0">
++    <title>REGISTRATION</title>
++</head>
++<body>
++
++   <form action="/submit" method="post">
++
++    <label for="FullName">Full Name</label>
++    <input type="text" id="FullName" name="FullName" placeholder="Full Name" required>
++    <p></p>
++
++    <label for="StudentID">Student ID</label>
++    <input type="text" id="StudentID" name="StudentID" placeholder="Student ID" required>
++    <p></p>
++
++    <label for="Email">Email</label>
++    <input type="email" id="Email" name="Email" placeholder="Email" required>
++    <p></p>
++
++    <label for="Password">Password</label>
++    <input type="password" id="Password" name="Password" required>
++    <p></p>
++
++    <label for="Birthday">Birthday</label>
++    <input type="date" id="Birthday" name="Birthday" required>
++    <p></p>
++
++    <label>Gender</label>
++    <input type="radio" name="Gender" value="Male"> Male
++    <input type="radio" name="Gender" value="Female"> Female
++    <p></p>
++
++    <label for="Program">Program</label>
++    <select id="Program" name="Program">
++        <option>BSIT</option>
++        <option>BSCS</option>
++        <option>BSBA</option>
++    </select>
++    <p></p>
++
++    <label>Hobbies</label>
++    <input type="checkbox" name="Hobby" value="Gaming"> Gaming
++    <input type="checkbox" name="Hobby" value="Music"> Music
++    <input type="checkbox" name="Hobby" value="Sports"> Sports
++    <p></p>
++
++    <label for="Address">Address</label><br>
++    <textarea id="Address" name="Address" placeholder="Address"></textarea>
++    <p></p>
++
++    <label for="Comments">Comments</label><br>
++    <textarea id="Comments" name="Comments" placeholder="Comments"></textarea>
++    <p></p>
++
++    <button type="submit">Submit</button>
++    <button type="reset">Reset</button>
++
++</form>
++    
++</body>
++</html>
+\ No newline at end of file
+diff --git a/HTML-LAB/schedule.html b/HTML-LAB/schedule.html
+new file mode 100644
+index 0000000..fba831c
+--- /dev/null
++++ b/HTML-LAB/schedule.html
+@@ -0,0 +1,46 @@
++<!DOCTYPE html>
++<html lang="en">
++<head>
++    <meta charset="UTF-8">
++    <meta name="viewport" content="width=device-width, initial-scale=1.0">
++    <title>HTML Tables</title>
++</head>
++<body>
++
++    <h2>Weekly Class Schedule</h2>
++    
++    <table>
++        <thead>
++            <tr>
++                <th>Day</th>
++                <th>Time</th>
++                <th>Subject</th>
++                <th>Room</th>
++                <th>Instructor</th>
++            </tr>
++        </thead>
++        <tbody>
++            <tr>
++                <td rowspan="2">Monday</td>
++                <td>8:50 AM - 10:10 AM</td>
++                <td>Cit 14 LAB</td>
++                <td>M307</td>
++                <td>Sir. Prim</td>
++            </tr>
++            <tr>
++                <td>10:10 AM - 11:30 AM</td>
++                <td>Cit 14 Lecture</td>
++                <td>M307</td>
++                <td>Sir. Prim</td>
++            </tr>
++            <tr>
++                <td colspan="5">Free Time (11:30 AM - 2:10 PM)</td>
++            </tr>
++        </tbody>
++    </table>
++
++
++
++
++</body>
++</html>
+\ No newline at end of file
+diff --git a/HTML-LAB/semantic.html b/HTML-LAB/semantic.html
+new file mode 100644
+index 0000000..f719375
+--- /dev/null
++++ b/HTML-LAB/semantic.html
+@@ -0,0 +1,79 @@
++<!DOCTYPE html>
++<html lang="en">
++<head>
++    <meta charset="UTF-8">
++    <meta name="viewport" content="width=device-width, initial-scale=1.0">
++    <title>Document</title>
++</head>
++<body>
++
++    <header>
++    <h1 align="center">"The Importance of Web Development Skills"</h1>
++    </header> 
++    
++    
++
++    <nav align="center">
++        <h2>
++            <a href="#MAIN">MAIN</a>
++            <a href="#ARTICLE">ARTICLE</a>
++            <a href="#ASIDE">ASIDE</a>
++            <a href="#FOOTER">FOOTER</a>
++        </h2>
++
++        
++
++        <h1 id="MAIN"></h1>
++        <p>
++            <main align="center">In an interconnected global economy, the internet serves as the primary gateway for communication, commerce, information, and governance. Every digital interaction—from booking a flight and managing bank accounts to streaming content and ordering groceries—relies on web applications. Behind every functional, secure, and intuitive digital experience is a web developer.</main>
++        </p>
++
++        
++
++        <h1 id="ARTICLE"></h1>
++
++        <p>
++            <article>High Market Demand: Companies across healthcare, finance, education, entertainment, and retail continuously recruit developers to build and maintain internal tools and public applications.
++
++Low Barrier to Entry with High Upside: Unlike traditional engineering disciplines that require specialized laboratory equipment, web development can be learned using a standard laptop and freely accessible documentation.
++
++Entrepreneurship and Prototyping: Entrepreneurs with web development skills can build minimum viable products (MVPs), validate business ideas, and launch products without relying on expensive agency contracts.
++
++Remote Work Flexibility: Because code can be written, reviewed, and deployed from anywhere, web development remains one of the top professions supporting flexible and remote working models.
++    </article>
++    </p>
++
++    <h1 id="ASIDE"></h1>
++
++    <aside>
++         <h4>Web Development in the Age of AI</h4>
++         <p>With the emergence of artificial intelligence tools that generate code snippets, some question whether manual web development skills remain relevant. In reality, AI tools make fundamental web development knowledge more valuable, not less.</p>
++
++      </aside>
++ 
++      <h1 id="FOOTER"></h1>
++
++
++      <footer>
++                <p>
++                While AI can write basic scripts or build simple templates, it lacks context, strategic judgement, and system-level awareness. Developers with strong fundamentals are needed to:
++                </p>  
++
++
++
++      </footer>
++       
++
++
++
++
++    </nav>
++
++   
++
++
++
++
++
++</body>
++</html>
+\ No newline at end of file
+diff --git a/emmet-laboratory/01-basic.html b/emmet-laboratory/01-basic.html
+new file mode 100644
+index 0000000..62378bc
+--- /dev/null
++++ b/emmet-laboratory/01-basic.html
+@@ -0,0 +1,26 @@
++<!DOCTYPE html>
++<html lang="en">
++<head>
++    <meta charset="UTF-8">
++    <meta name="viewport" content="width=device-width, initial-scale=1.0">
++    <title>Document</title>
++</head>
++<body>
++    
++    <h1></h1>
++    <h2></h2>
++    <h2></h2>
++    <p></p>
++    <p></p>
++    <p></p>
++    <div></div>
++    <header></header>
++    <nav></nav>
++    <main></main>
++    <footer></footer>
++
++
++
++
++</body>
++</html>
+\ No newline at end of file
+diff --git a/emmet-laboratory/02-classes-ids.html b/emmet-laboratory/02-classes-ids.html
+new file mode 100644
+index 0000000..ab9cbb1
+--- /dev/null
++++ b/emmet-laboratory/02-classes-ids.html
+@@ -0,0 +1,65 @@
++<!DOCTYPE html>
++<html lang="en">
++<head>
++    <meta charset="UTF-8">
++    <meta name="viewport" content="width=device-width, initial-scale=1.0">
++    <title>Document</title>
++</head>
++<body>
++
++    <p class="introduction"></p>
++    <div id="container"></div>
++    <div class="class featured"></div>
++    <section id="about" class="content-section"></section>
++
++    <ul>
++        <li></li>
++    </ul>
++
++    <nav>
++        <ul>
++            <li></li>
++        </ul>
++    </nav>
++
++    <nav>
++        <ul>
++            <li></li>
++            <li></li>
++            <li></li>
++            <li></li>
++            <li></li>
++        </ul>
++    </nav>
++
++    <h1></h1>
++    <p></p>
++
++    <h1></h1>
++    <h2></h2>
++    <p></p>
++    <p></p>
++
++    <li></li>
++    <li></li>
++    <li></li>
++    <li></li>
++    <li></li>
++
++    <div></div>
++    <div></div>
++    <div></div>
++
++    <p></p>
++    <p></p>
++    <p></p>
++    <p></p>
++    <p></p>
++
++    <h1>Web Technologies</h1>
++
++    <h1>My Web Development Journey</h1>
++    <p>I am learning Html, CSS, and JavaScipt and web development.</p>
++
++</body>
++</html>
+\ No newline at end of file
+diff --git a/emmet-laboratory/03-navigation.html b/emmet-laboratory/03-navigation.html
+new file mode 100644
+index 0000000..598d391
+--- /dev/null
++++ b/emmet-laboratory/03-navigation.html
+@@ -0,0 +1,83 @@
++<!DOCTYPE html>
++<html lang="en">
++<head>
++    <meta charset="UTF-8">
++    <meta name="viewport" content="width=device-width, initial-scale=1.0">
++    <title>Document</title>
++</head>
++<body>
++    
++    <ul>
++        <li class="item1"></li>
++        <li class="item2"></li>
++        <li class="item3"></li>
++        <li class="item4"></li>
++        <li class="item5"></li>
++    </ul>
++    
++    <ul>
++        <li class="">Menu 1</li>
++        <li class="">Menu 2</li>
++        <li class="">Menu 3</li>
++        <li class="">Menu 4</li>
++        <li class="">Menu 5</li>
++    </ul>
++
++    <ul>
++        <li class="Home">Home</li>
++        <li class="About">About</li>
++        <li class="Services">Services</li>
++        <li class="Project">Project</li>
++        <li class="Contact">Contact</li>
++    </ul>
++
++    <nav>
++        <ul>
++            <li><a href=""></a></li>
++            <li><a href=""></a></li>
++            <li><a href=""></a></li>
++            <li><a href=""></a></li>
++            <li><a href=""></a></li>
++        </ul>
++    </nav>
++
++    <nav>
++        <ul>
++            <li><a href="">Menu 1</a></li>
++            <li><a href="">Menu 2</a></li>
++            <li><a href="">Menu 3</a></li>
++            <li><a href="">Menu 4</a></li>
++            <li><a href="">Menu 5</a></li>
++        </ul>
++    </nav>
++
++    <nav>
++        <ul>
++            <liHome></liHome>
++            Home
++            <liAbout></liAbout>
++            About
++            <liPortfolio></liPortfolio>
++            Portfolio
++            <liServices></liServices>
++            Services
++            <liContact></liContact>
++            Contact
++        </ul>
++    </nav>
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++</body>
++</html>
+\ No newline at end of file
+diff --git a/emmet-laboratory/index.html b/emmet-laboratory/index.html
+new file mode 100644
+index 0000000..d01f779
+--- /dev/null
++++ b/emmet-laboratory/index.html
+@@ -0,0 +1,11 @@
++<!DOCTYPE html>
++<html lang="en">
++<head>
++    <meta charset="UTF-8">
++    <meta name="viewport" content="width=device-width, initial-scale=1.0">
++    <title>Document</title>
++</head>
++<body>
++    
++</body>
++</html>
+\ No newline at end of file
+
+commit 16526422462aa7d9f7612e4cd2bc45375732c9ea
+Author:     CeynasDev <devonceynas435@gmail.com>
+AuthorDate: 2026-09-23 01:53:19 +0000
+Commit:     CeynasDev <devonceynas435@gmail.com>
+CommitDate: 2026-09-23 01:56:11 +0000
+
+    2nd commit
+
+diff --git a/HTML-LAB/about.html b/HTML-LAB/about.html
+new file mode 100644
+index 0000000..e69de29
+diff --git a/HTML-LAB/contact.html b/HTML-LAB/contact.html
+new file mode 100644
+index 0000000..e69de29
+diff --git a/HTML-LAB/formatting.html b/HTML-LAB/formatting.html
+new file mode 100644
+index 0000000..5d8b55b
+--- /dev/null
++++ b/HTML-LAB/formatting.html
+@@ -0,0 +1,32 @@
++<!DOCTYPE html>
++<html lang="en">
++<head>
++    <meta charset="UTF-8">
++    <meta name="viewport" content="width=device-width, initial-scale=1.0">
++    <title>Text Formatting</title>
++</head>
++<body>
++    <p><b>bold</b>text</p>
++    <p><strong>strong</strong>text</p>
++    <p><i>italized</i>text</p>
++    <p><em>emphasized</em>text</p>
++    <p><u>underlined</u>text</p>
++    <p><mark>highlighted</mark>text</p>
++    <p><small>smaller</small>text</p>
++    <p><del>delete</del>text</p>
++    <p><ins>insert</ins>text</p>
++    <p><sub>subscript</sub>text</p>
++    <p><sup>superscript</sup>text</p>
++    
++
++
++    <p>
++     
++    <b>H2<strong>O</b>
++        <p></p>
++    <em>E = mc</em>2
++
++    </p>
++    
++</body>
++</html>
+\ No newline at end of file
+diff --git a/HTML-LAB/images.html b/HTML-LAB/images.html
+new file mode 100644
+index 0000000..e69de29
+diff --git a/HTML-LAB/index.html b/HTML-LAB/index.html
+new file mode 100644
+index 0000000..c4e5d1c
+--- /dev/null
++++ b/HTML-LAB/index.html
+@@ -0,0 +1,27 @@
++<!DOCTYPE html>
++<html lang="en">
++<head>
++    <meta charset="UTF-8">
++    <meta name="viewport" content="width=device-width, initial-scale=1.0">
++    <title>My Personal Page</title>
++</head>
++<body>
++
++<p>====================================</p>
++    <h1>MY PERSONAL PAGE</h1>
++<p>====================================</p>
++    <h2>Devon Angelo M. Ceynas</h2>
++    <p>Bachelor of Science in Information Technology</p>
++    <p>About Me</p>
++    <p>-------------</p>
++    <p>I am a student interested in web development</p>
++    <p>MY HOBIES</p>
++    <p>----------------</p>
++    <p>I enjoy watching kdrama, reading manhwa, and eating</p>
++    <p>=======================================</p>
++
++
++
++
++</body>
++</html>
+\ No newline at end of file
+diff --git a/HTML-LAB/links.html b/HTML-LAB/links.html
+new file mode 100644
+index 0000000..215c8d8
+--- /dev/null
++++ b/HTML-LAB/links.html
+@@ -0,0 +1,30 @@
++<!DOCTYPE html>
++<html lang="en">
++<head>
++    <meta charset="UTF-8">
++    <meta name="viewport" content="width=device-width, initial-scale=1.0">
++    <title>Document</title>
++</head>
++<body>
++    
++    <h1>NAVIGATION</h1>
++    <ul>
++        <li><a href="index.html">Home</a></li>
++        <li><a href="about.html">About</a></li>
++        <li><a href="contact.html">Contact</a></li>
++    </ul>
++
++    <a href="#links">Skip to Links</a>
++
++    <h1 id="links">LINKS</h1>
++    <ul>
++        <li><a href="https://google.com">Google</a></li>
++        <li><a href="https://youtube.com">YouTube</a></li>
++        <li><a href="https://github.com">GitHub</a></li>
++        <li><a href="https://web.uc-bcf.edu.ph/">UC web</a></li>
++    </ul>
++
++
++    
++</body>
++</html>
+\ No newline at end of file
+diff --git a/HTML-LAB/lists.html b/HTML-LAB/lists.html
+new file mode 100644
+index 0000000..34ed693
+--- /dev/null
++++ b/HTML-LAB/lists.html
+@@ -0,0 +1,42 @@
++<!DOCTYPE html>
++<html lang="en">
++<head>
++    <meta charset="UTF-8">
++    <meta name="viewport" content="width=device-width, initial-scale=1.0">
++    <title>Document</title>
++</head>
++<body>
++    <p><b>UNORDERED LIST</b></p>
++    <ul>
++        <li>Smoked Chicken</li>
++        <li>Palabok</li>
++        <li>Lechon kawali</li>
++        <li>Tinola</li>
++        <li>Steak</li>
++    </ul>
++
++    <p><b>ORDERED LIST</b></p>
++    <ul>
++        <li>Python</li>
++        <li>JavaScript</li>
++        <li>Java</li>
++        <li>TypeScript</li>
++        <li>C#</li>
++    </ul>
++    
++    <p><b>NESTED LIST</b></p>
++<ul>Computer Science
++
++    <ul>Programming
++    <li>Java</li>
++    <li>Python</li>
++    <li>PHP</li>
++   </ul>Web Development
++   <ol>
++    <li>HTML</li>
++    <li>CSS</li>
++    <li>JavaScript</li>
++   </ol>
++
++</body>
++</html>
+\ No newline at end of file
+
+commit 0ca90d5734de756d59ea3223dfe4ba16fee0aa7a
+Author:     CeynasDev <devonceynas435@gmail.com>
+AuthorDate: 2026-09-16 09:19:25 +0800
+Commit:     GitHub <noreply@github.com>
+CommitDate: 2026-09-16 09:19:25 +0800
+
+    Delete html-lab/HTML-LAB directory
+
+diff --git a/html-lab/HTML-LAB/about.html b/html-lab/HTML-LAB/about.html
+deleted file mode 100644
+index e69de29..0000000
+diff --git a/html-lab/HTML-LAB/contact.html b/html-lab/HTML-LAB/contact.html
+deleted file mode 100644
+index e69de29..0000000
+diff --git a/html-lab/HTML-LAB/formatting.html b/html-lab/HTML-LAB/formatting.html
+deleted file mode 100644
+index e69de29..0000000
+diff --git a/html-lab/HTML-LAB/index.html b/html-lab/HTML-LAB/index.html
+deleted file mode 100644
+index 85ecbae..0000000
+--- a/html-lab/HTML-LAB/index.html
++++ /dev/null
+@@ -1,39 +0,0 @@
+-<!DOCTYPE html>
+-<html>
+-<head>
+-    <title>My Personal Page</title>
+-</head>
+-
+-<body>
+-
+-    <h1>MY PERSONAL PAGE</h1>
+-
+-    <p>Gio Aaron De Guzman</p>
+-
+-    <p>Bachelor of Science in Information Technology Major in Web Development</p>
+-
+-
+-    <h2>About Me</h2>
+-
+-
+-    <hr>
+-
+-    <p>I am a student interested in web development. I enjoy learning how websites are created using HTML.</p>
+-
+-    <hr>
+-
+-
+-    <h2>My Hobbies</h2>
+-
+-    <hr>
+-
+-
+-    <p>My Hobbies are programming, videography, and gaming. And like to listen to music my favorite artist is keshi.</p>
+-
+-    <p>My goal is to improve my skills in technology and become a successful IT professional.</p>
+-
+-    <hr>
+-
+-
+-</body>
+-</html>
+\ No newline at end of file
+
+commit d128417485923de478bd9e857a1e5a3b68b82d2d
+Author:     M307 User <M307User@lab.uc-bcf.local>
+AuthorDate: 2026-09-15 09:55:39 +0800
+Commit:     M307 User <M307User@lab.uc-bcf.local>
+CommitDate: 2026-09-15 09:55:39 +0800
+
+    Update my work
+
+diff --git a/html-lab/formatting.html b/html-lab/HTML-LAB/about.html
+similarity index 100%
+rename from html-lab/formatting.html
+rename to html-lab/HTML-LAB/about.html
+diff --git a/html-lab/HTML-LAB/contact.html b/html-lab/HTML-LAB/contact.html
+new file mode 100644
+index 0000000..e69de29
+diff --git a/html-lab/HTML-LAB/formatting.html b/html-lab/HTML-LAB/formatting.html
+new file mode 100644
+index 0000000..e69de29
+diff --git a/html-lab/HTML-LAB/index.html b/html-lab/HTML-LAB/index.html
+new file mode 100644
+index 0000000..85ecbae
+--- /dev/null
++++ b/html-lab/HTML-LAB/index.html
+@@ -0,0 +1,39 @@
++<!DOCTYPE html>
++<html>
++<head>
++    <title>My Personal Page</title>
++</head>
++
++<body>
++
++    <h1>MY PERSONAL PAGE</h1>
++
++    <p>Gio Aaron De Guzman</p>
++
++    <p>Bachelor of Science in Information Technology Major in Web Development</p>
++
++
++    <h2>About Me</h2>
++
++
++    <hr>
++
++    <p>I am a student interested in web development. I enjoy learning how websites are created using HTML.</p>
++
++    <hr>
++
++
++    <h2>My Hobbies</h2>
++
++    <hr>
++
++
++    <p>My Hobbies are programming, videography, and gaming. And like to listen to music my favorite artist is keshi.</p>
++
++    <p>My goal is to improve my skills in technology and become a successful IT professional.</p>
++
++    <hr>
++
++
++</body>
++</html>
+\ No newline at end of file
+
+commit f76eeb4979df414cee8c78ba89a668188a5d324e
+Author:     M307 User <M307User@lab.uc-bcf.local>
+AuthorDate: 2026-09-15 09:50:44 +0800
+Commit:     M307 User <M307User@lab.uc-bcf.local>
+CommitDate: 2026-09-15 09:50:44 +0800
+
+    Add formatting page
+
+diff --git a/html-lab/formatting.html b/html-lab/formatting.html
+new file mode 100644
+index 0000000..e69de29
+
+commit 97b29f6b524fa24ae8249811c5e0673528da7e15
+Author:     M307 User <M307User@lab.uc-bcf.local>
+AuthorDate: 2026-09-07 09:59:59 +0800
+Commit:     M307 User <M307User@lab.uc-bcf.local>
+CommitDate: 2026-09-07 09:59:59 +0800
+
+    first commit
+
+diff --git a/Pusong Bato.txt b/Pusong Bato.txt
+new file mode 100644
+index 0000000..b773bff
+--- /dev/null
++++ b/Pusong Bato.txt	
+@@ -0,0 +1,3 @@
++"Pusong Bato"
++Nang ika'y Ibigin Ko
++Pusong koy biglang nagbago
+\ No newline at end of file
