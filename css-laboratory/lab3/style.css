@@ -1,0 +1,48 @@
+body {
+    background-color: #f4f6f8;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #333333;
+    margin: 0;
+    padding: 24px;
+}
+
+
+h1 {
+    font-size: 32px;
+    color: #002b5b;
+    text-align: center;
+}
+
+
+h2 {
+    font-size: 22px;
+    color: #1b4d3e;
+    margin-top: 24px;
+}
+
+
+p {
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+
+ul {
+    line-height: 1.8;
+    margin-bottom: 16px;
+}
+
+li {
+    font-size: 16px;
+}
+
+
+a {
+    color: #145da0;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+a:hover {
+    text-decoration: underline;
+}
